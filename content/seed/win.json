@@ -1,0 +1,331 @@
+{
+ "brand": "win",
+ "name": "WiN",
+ "logo": "/brands/win/lg_win.webp",
+ "logoHeight": 40,
+ "amazonStore": "https://www.amazon.ae/stores/page/BC452D74-1589-4DC1-A08E-B64410F333A7",
+ "theme": {
+  "accent": "#D2232A",
+  "accentDark": "#A8181E",
+  "tint": "#F3F5FB",
+  "ink": "#152A6B",
+  "body": "#2B3352",
+  "font": "Rubik",
+  "headingWeight": "700",
+  "radius": 18,
+  "buttonShape": "pill",
+  "maxWidth": 1200
+ },
+ "contact": {
+  "whatsapp": "971589661171",
+  "whatsappDisplay": "+971 58 966 1171",
+  "email": "",
+  "deliveryNote": "Across the UAE"
+ },
+ "nav": {
+  "show": "yes",
+  "sticky": "yes",
+  "cta": "Trade enquiry",
+  "amazonLabel": "Amazon store"
+ },
+ "footer": {
+  "text": "WiN. Household and pantry essentials, UAE.",
+  "showAmazon": "yes"
+ },
+ "seo": {
+  "title": "WiN | Every clean is a win",
+  "description": "Power Cleaning dishwashing liquid, glass cleaner, laundry powder, toilet cleaner, facial tissues and paper cups. Supplied to cafés, offices, cleaning companies and retailers across the UAE.",
+  "shareImage": ""
+ },
+ "sections": [
+  {
+   "id": "hero",
+   "type": "hero",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "text-left",
+   "tagline": "Every clean is a win",
+   "title": "Dishwash, glass, laundry and paper essentials",
+   "arabic": "كل تنظيفة فوز",
+   "lede": "Power Cleaning dishwashing liquid, glass cleaner, laundry powder, toilet cleaner, facial tissues and paper cups. Supplied to cafés, offices, cleaning companies and retailers across the UAE.",
+   "primaryLabel": "Request trade pricing",
+   "secondaryLabel": "Shop on Amazon",
+   "secondaryLink": "https://www.amazon.ae/stores/page/BC452D74-1589-4DC1-A08E-B64410F333A7",
+   "imageHeight": 460,
+   "images": [
+    {
+     "src": "/brands/win/wn_glass.webp",
+     "height": 78
+    },
+    {
+     "src": "/brands/win/wn_laundry.webp",
+     "height": 92
+    },
+    {
+     "src": "/brands/win/wn_dish.webp",
+     "height": 86
+    },
+    {
+     "src": "/brands/win/wn_toilet.webp",
+     "height": 74
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "type": "facts",
+   "visible": true,
+   "background": "white",
+   "padding": "compact",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "row",
+   "items": [
+    {
+     "value": "1 L",
+     "label": "Dishwash and glass cleaner"
+    },
+    {
+     "value": "6",
+     "label": "Product categories"
+    },
+    {
+     "value": "2-ply",
+     "label": "Facial tissue, 200 sheets"
+    },
+    {
+     "value": "2.5 to 12 oz",
+     "label": "Paper cup sizes"
+    }
+   ]
+  },
+  {
+   "id": "categories",
+   "type": "categories",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "categories",
+   "menuLabel": "Categories",
+   "layout": "cards",
+   "title": "Six categories, all everyday use",
+   "subtitle": "Products that a kitchen, pantry or washroom goes through every week.",
+   "items": [
+    {
+     "name": "Dishwash",
+     "desc": "Power Cleaning liquid in lemon and lavender",
+     "image": "/brands/win/wn_dish.webp",
+     "link": ""
+    },
+    {
+     "name": "Glass cleaner",
+     "desc": "Glass and surface cleaner, 1 L, packs of 4 to 6",
+     "image": "/brands/win/wn_glass.webp",
+     "link": ""
+    },
+    {
+     "name": "Laundry",
+     "desc": "Laundry detergent powder, floral scent, 20 kg",
+     "image": "/brands/win/wn_laundry.webp",
+     "link": ""
+    },
+    {
+     "name": "Toilet cleaner",
+     "desc": "Limescale remover, 750 ml",
+     "image": "/brands/win/wn_toilet.webp",
+     "link": ""
+    },
+    {
+     "name": "Facial tissues",
+     "desc": "2-ply, 200 sheets, boxes and nylon packs",
+     "image": "/brands/win/wn_tissue.webp",
+     "link": ""
+    },
+    {
+     "name": "Paper cups",
+     "desc": "Hot and cold cups, 2.5 oz to 12 oz",
+     "image": "/brands/win/wn_cups.webp",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "type": "products",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "range",
+   "menuLabel": "Range",
+   "layout": "4",
+   "title": "The range",
+   "subtitle": "A selection of the core lines across the kitchen, washroom and pantry.",
+   "linkLabel": "View on Amazon",
+   "cardStyle": "plain",
+   "items": [
+    {
+     "name": "Power Cleaning dishwashing liquid",
+     "size": "Lemon and lavender",
+     "code": "",
+     "image": "/brands/win/wn_dish.webp",
+     "link": "https://www.amazon.ae/dp/B0DHP6YWRJ"
+    },
+    {
+     "name": "Dishwashing liquid set",
+     "size": "1500 ml, lavender and lemon",
+     "code": "",
+     "image": "/brands/win/wn_dishset.webp",
+     "link": "https://www.amazon.ae/dp/B0F1YGQCRS"
+    },
+    {
+     "name": "Glass and surface cleaner",
+     "size": "1 L spray bottles",
+     "code": "",
+     "image": "/brands/win/wn_glass.webp",
+     "link": "https://www.amazon.ae/dp/B0CS6X4R5B"
+    },
+    {
+     "name": "Laundry detergent powder, floral",
+     "size": "20 kg bag",
+     "code": "",
+     "image": "/brands/win/wn_laundry.webp",
+     "link": "https://www.amazon.ae/dp/B0HMKLV4K9"
+    },
+    {
+     "name": "Limescale remover toilet cleaner",
+     "size": "750 ml",
+     "code": "",
+     "image": "/brands/win/wn_toilet.webp",
+     "link": "https://www.amazon.ae/dp/B0FWD2DFYT"
+    },
+    {
+     "name": "Premium facial tissue",
+     "size": "2-ply, 200 sheets",
+     "code": "",
+     "image": "/brands/win/wn_tissue.webp",
+     "link": "https://www.amazon.ae/dp/B0FCMNQMNB"
+    },
+    {
+     "name": "Printed paper cups",
+     "size": "4 oz, 25 pcs",
+     "code": "",
+     "image": "/brands/win/wn_cups.webp",
+     "link": "https://www.amazon.ae/dp/B0D8G6BSJF"
+    },
+    {
+     "name": "Paper cups",
+     "size": "2.5 oz, 50 pcs",
+     "code": "",
+     "image": "/brands/win/wn_cups2.webp",
+     "link": "https://www.amazon.ae/dp/B0D8H4LBVH"
+    }
+   ],
+   "note": "Pack sizes and variants as listed on the WiN Amazon store. Trade customers can order by carton."
+  },
+  {
+   "id": "business",
+   "type": "lists",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "business",
+   "menuLabel": "For business",
+   "layout": "two-column",
+   "title": "For kitchens, pantries and shops",
+   "subtitle": "Cafés, offices and cleaning teams reorder these lines every month. Trade accounts buy by the carton.",
+   "leftTitle": "Who we supply",
+   "leftItems": [
+    {
+     "title": "Cafés and restaurants",
+     "text": "Paper cups, dishwash and glass cleaner"
+    },
+    {
+     "title": "Offices and co-working",
+     "text": "Tissues, cups and pantry dishwash"
+    },
+    {
+     "title": "Cleaning and facilities companies",
+     "text": "Glass cleaner and toilet cleaner in volume"
+    },
+    {
+     "title": "Supermarkets and retailers",
+     "text": "Shelf-ready single packs and value packs"
+    }
+   ],
+   "rightTitle": "What trade accounts get",
+   "rightItems": [
+    {
+     "title": "Carton pricing",
+     "text": "Priced on your monthly volume"
+    },
+    {
+     "title": "Bulk cup packs",
+     "text": "Paper cups up to 2,000 pieces per pack"
+    },
+    {
+     "title": "Repeat orders",
+     "text": "Set a monthly delivery so stock does not run out"
+    },
+    {
+     "title": "Reseller terms",
+     "text": "Separate pricing for distributors and shops"
+    }
+   ]
+  },
+  {
+   "id": "enquiry",
+   "type": "enquiry",
+   "visible": true,
+   "background": "dark",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "anchor": "enquiry",
+   "layout": "split",
+   "title": "Get trade pricing",
+   "subtitle": "Tell us what you need and roughly how much you use each month. We reply on WhatsApp with carton pricing and delivery terms.",
+   "businessTypes": [
+    "Café or restaurant",
+    "Office or co-working",
+    "Cleaning or facilities company",
+    "Supermarket or retailer",
+    "Distributor",
+    "Other"
+   ],
+   "productOptions": [
+    "Dishwash",
+    "Glass cleaner",
+    "Laundry",
+    "Toilet cleaner",
+    "Facial tissues",
+    "Paper cups"
+   ],
+   "volumeUnit": "cartons",
+   "buttonLabel": "Send on WhatsApp",
+   "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
+  },
+  {
+   "id": "amazon",
+   "type": "cta",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "boxed",
+   "title": "Buying for home?",
+   "subtitle": "The WiN range is on Amazon.ae.",
+   "buttonLabel": "Visit the Amazon store",
+   "buttonLink": "https://www.amazon.ae/stores/page/BC452D74-1589-4DC1-A08E-B64410F333A7"
+  }
+ ]
+}
